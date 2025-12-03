@@ -1,0 +1,34 @@
+{
+  "usuarios": [
+    {
+      "id": "user_001",
+      "nombre": "Juan Pérez",
+      "email": "juan.perez@email.com",
+      "telefono": "+56912345678"
+    },
+    {
+      "id": "user_002",
+      "nombre": "María González",
+      "email": "maria.gonzalez@email.com",
+      "telefono": "+56923456789"
+    },
+    {
+      "id": "user_003",
+      "nombre": "Carlos Rodríguez",
+      "email": "carlos.rodriguez@email.com",
+      "telefono": "+56934567890"
+    },
+    {
+      "id": "user_004",
+      "nombre": "Ana Martínez",
+      "email": "ana.martinez@email.com",
+      "telefono": "+56945678901"
+    },
+    {
+      "id": "user_005",
+      "nombre": "Pedro Sánchez",
+      "email": "pedro.sanchez@email.com",
+      "telefono": "+56956789012"
+    }
+  ]
+}

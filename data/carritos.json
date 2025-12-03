@@ -1,0 +1,129 @@
+{
+  "carritos": [
+    {
+      "id": 1,
+      "compradorId": "user_001",
+      "total": 59997,
+      "items": [
+        {
+          "productoId": 101,
+          "cantidad": 3,
+          "precio": 19999,
+          "name": "Collar luminiscente",
+          "description": "Collar LED para mascotas con luz intermitente",
+          "category": "accesorios",
+          "imageUrl": "https://ejemplo.com/collar.jpg",
+          "quantity": 50
+        }
+      ],
+      "createdAt": "2025-11-20T21:45:00Z",
+      "updatedAt": "2025-11-20T21:47:35Z"
+    },
+    {
+      "id": 2,
+      "compradorId": "user_002",
+      "total": 89970,
+      "items": [
+        {
+          "productoId": 102,
+          "cantidad": 2,
+          "precio": 29990,
+          "name": "Cama ortopédica para perros",
+          "description": "Cama con espuma de memoria para mascotas grandes",
+          "category": "camas",
+          "imageUrl": "https://ejemplo.com/cama.jpg",
+          "quantity": 25
+        },
+        {
+          "productoId": 103,
+          "cantidad": 1,
+          "precio": 29990,
+          "name": "Transportadora premium",
+          "description": "Transportadora con ventilación y ruedas",
+          "category": "transporte",
+          "imageUrl": "https://ejemplo.com/transportadora.jpg",
+          "quantity": 15
+        }
+      ],
+      "createdAt": "2025-11-21T10:30:00Z",
+      "updatedAt": "2025-11-21T10:45:00Z"
+    },
+    {
+      "id": 3,
+      "compradorId": "user_003",
+      "total": 45970,
+      "items": [
+        {
+          "productoId": 104,
+          "cantidad": 5,
+          "precio": 5990,
+          "name": "Juguete masticable",
+          "description": "Juguete de goma resistente para perros",
+          "category": "juguetes",
+          "imageUrl": "https://ejemplo.com/juguete.jpg",
+          "quantity": 100
+        },
+        {
+          "productoId": 105,
+          "cantidad": 2,
+          "precio": 7990,
+          "name": "Plato antideslizante",
+          "description": "Plato de acero inoxidable con base de goma",
+          "category": "alimentacion",
+          "imageUrl": "https://ejemplo.com/plato.jpg",
+          "quantity": 80
+        }
+      ],
+      "createdAt": "2025-11-22T14:20:00Z",
+      "updatedAt": "2025-11-22T14:35:00Z"
+    },
+    {
+      "id": 4,
+      "compradorId": "user_004",
+      "total": 159960,
+      "items": [
+        {
+          "productoId": 106,
+          "cantidad": 4,
+          "precio": 39990,
+          "name": "Arnés antitirones",
+          "description": "Arnés ergonómico para paseos sin tirones",
+          "category": "paseo",
+          "imageUrl": "https://ejemplo.com/arnes.jpg",
+          "quantity": 30
+        }
+      ],
+      "createdAt": "2025-11-23T09:00:00Z",
+      "updatedAt": "2025-11-23T09:15:00Z"
+    },
+    {
+      "id": 5,
+      "compradorId": "user_005",
+      "total": 124950,
+      "items": [
+        {
+          "productoId": 107,
+          "cantidad": 1,
+          "precio": 89990,
+          "name": "Fuente de agua automática",
+          "description": "Fuente con filtro de carbón y sensor de nivel",
+          "category": "alimentacion",
+          "imageUrl": "https://ejemplo.com/fuente.jpg",
+          "quantity": 20
+        },
+        {
+          "productoId": 108,
+          "cantidad": 2,
+          "precio": 17480,
+          "name": "Snacks premium",
+          "description": "Pack de snacks naturales para perros",
+          "category": "alimentos",
+          "imageUrl": "https://ejemplo.com/snacks.jpg",
+          "quantity": 200
+        }
+      ],
+      "createdAt": "2025-11-24T16:45:00Z",
+      "updatedAt": "2025-11-24T17:00:00Z"
+    }
+  ]
+}
